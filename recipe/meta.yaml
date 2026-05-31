@@ -1,13 +1,13 @@
 {% set name = "asgi-correlation-id" %}
-{% set version = "4.3.3" %}
+{% set version = "5.0.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/asgi_correlation_id-{{ version }}.tar.gz
-  sha256: 25d89b52f3d32c0f3b4915a9fc38d9cffc7395960d05910bdce5c13023dc237b
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/asgi_correlation_id-{{ version }}.tar.gz
+  sha256: 31fb8e5bce229fdf01b7be83d7969957a5adc4f99c3c2bc31338d3ff3070f5fc
 
 build:
   noarch: python
